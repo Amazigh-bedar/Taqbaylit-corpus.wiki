@@ -5,7 +5,7 @@ this page is dedicaced to the creation of a corpus for the Taqbaylit language
 1. Azul fell-ak
 2. Azul fell-am
 3. Azul fell-awen
-4. Azul fell-aakent
+4. Azul fell-akent
 5. isem-iw Amaziɣ
 6. qqaṛen-iyi Amaziɣ
 7. Ččiɣ aɣṛum
@@ -96,3 +96,61 @@ this page is dedicaced to the creation of a corpus for the Taqbaylit language
 91. tceffu dima ɣef imeslayen n yemma-s
 92. ceffun ansa i ɛeddan
 93. tceffum i kullec ḥaca i tidet 
+94. Yuzel iḍelli deg wannar
+95. Uzlen seg taddart ufella armi d asif
+96. tekki ɣef tqeffilt-nni tazeggaɣt
+97. tekki ɣef kra n tqeffilt
+98. tekki ɣef tqeffilt tayeffust
+99. tekki ɣef tqeffilt tazelmaḍt
+100. cɛel tafat
+101. Cɛel tafat n tkuzint
+102. Cɛel tafatin n texxamin i meṛṛa
+103. Cɛel aselkim-inek
+104. Cɛel aselkim-inek, trajuḍ kra n lweqt.
+105. Nadi anda ara truḥeḍ
+106. Yettnadi deg tcekkaṛin
+107. Bɣan ad nadin ula d nutni
+108. Sɛan ayen i ttnadin deg txemmat-nni
+109. Ffɣen ad nadin ma yella kra ara afen
+110. Yebna axxam
+111. Yezdeɣ deg uxxam n gma-s
+112. Zedɣen deg tuddar n idurar
+113. Zedɣent nnig n ttjuṛ
+114. yemɣi ujeǧǧig
+115. Yemɣi-d ṛṛbiɛ n tefsut
+116. Ittemɣay-d mkul aseggas deg tefsut
+117. D aman i yessemɣayen ayen yettwaẓẓan
+118. Ẓẓu kra n tzemrin ara d-afen warraw-ik
+119. Wa itteẓẓu, wayeḍ iqelleɛ
+120. Iḥemmel ijeǧǧigen n tefsut
+121. Ḥemmlen ad ḥewsen di tefsut
+122. Ssnen imukan yelhan deg tefsut
+123. Cebḥen wussan n tefsut
+124. Tecbeḥ tefsut s yiṭij-is d wussan-is ḥlawen
+125. Iḥemmel tamdakelt-is mliḥ
+126. Myeḥmalen yerna mliḥ
+127. Tḥemmel-it seg wasmi tella d tabesṭuḥt
+128. Tebɣa ad taɣ argaz ara tt-iḥemmlen
+129. D tayri i yebnan tudert
+130. Tecbeḥ tayri n temẓi
+131. Tecbeḥ temẓi s tayri-s
+132. Tecbeḥ temẓi s wussan n wurar
+133. D temẓi i ixeddmen ɣef temɣeṛ
+134. Yelha wurar n temẓi
+135. Yessen ad yurar tiqemca n wallen
+136. Tessen ad teffer fell-as
+137. Msebɣan si zik mačči armi d ass-a
+138. Tensa tafat n texxamt
+139. Yensa uselkim-inek
+140. Yettnus uselkim-inek
+141. Ur d-iqqim ara aṭas i wakken ad ines uselkim-inek
+142. Wali ma yella iṣeḥḥa wayen i d-turiḍ
+143. Yettnadi ma yella ad d-yaf ayen i tefreḍ
+144. Ffɣen-d iɣerdayen
+145. Rewlen wuccanen ar lexla
+146. Ur ssinen ara ayen yelhan
+147. Ssnen kan ad wten deg wiyaḍ
+148. Yiwen ur icɣil d ccɣel-is
+149. Ttnadin kan amek ara wten deg wayeḍ
+150. Ttasen-d yal aseggas
+151. 
